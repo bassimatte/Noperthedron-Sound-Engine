@@ -27,7 +27,7 @@ This is an experimental Python sound engine, rather than a finished browser inst
 
 ## License
 
-Matteo Bassi's original software code is licensed under the [Bassimat Software License](LICENSE). It permits free personal and professional use, modification for your own use, non-commercial sharing under the stated conditions, and commercial use of your own original creative output. Commercial redistribution or incorporation of the covered software into a commercial software product or service requires prior written permission. Existing rights and separately licensed components are unaffected.
+Matteo Bassi's original software code is licensed under the [Bassimat Software License v1.1](LICENSE). It permits free personal and professional use, modification for your own use, non-commercial sharing under the stated conditions, and commercial use of your own original creative output. Commercial redistribution or incorporation of the covered software into a commercial software product or service requires prior written permission. Existing rights and separately licensed components are unaffected.
 
 Dependencies retain their own licenses. The example recordings, visual renders and any third-party materials are not covered by a blanket grant of reuse rights; their individual terms, if specified, apply.
 
